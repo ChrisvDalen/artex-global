@@ -22,14 +22,14 @@
 # structural + compilation validation the Sigma README documents, made executable.
 #
 # Usage:   detections/tests/sigma/run.sh
-# Env:     PYTHON_IMAGE      (default python:3.12-slim)
+# Env:     PYTHON_IMAGE      (default python:3.15-slim)
 #          SIGMA_CLI_VERSION (default 3.1.0 — the pinned reference version)
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$HERE/../../.." && pwd)"
 SIGMA_DIR="$REPO/detections/sigma"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.15-slim}"
 SIGMA_CLI_VERSION="${SIGMA_CLI_VERSION:-3.1.0}"
 
 # Everything runs inside the container: check.sh installs the pinned sigma-cli and

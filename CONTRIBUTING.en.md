@@ -85,7 +85,7 @@ The original (Chinese) is preserved as `finding-traffic-evidence-zh.md` in the s
 ### Required versions
 
 - Go 1.26 or later (per `go.mod`)
-- Node.js 22 or later (per the release workflow)
+- Node.js 22.22.2 or later (the release workflow uses 26)
 - Docker and Docker Compose (for local runs and verification)
 
 ### Backend (Go)

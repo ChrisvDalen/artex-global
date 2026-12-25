@@ -221,7 +221,7 @@ RESULT: PASS
 ```
 
 단언이 하나라도 실패하면 스크립트가 0 이 아닌 코드로 종료하므로 CI 나 pre-commit 훅에 그대로 넣을 수
-있습니다. pySigma 는 기준 버전(`2.0.0`)으로 고정돼 있습니다. 내부에 미러를 두었다면 `PYSIGMA_VERSION`
+있습니다. pySigma 는 기준 버전(`2.5.0`)으로 고정돼 있습니다. 내부에 미러를 두었다면 `PYSIGMA_VERSION`
 으로 버전을, `PYTHON_IMAGE` 로 이미지를 재정의하십시오.
 
 ## Sigma 백엔드 이식성: [`sigma_backends/`](sigma_backends/)

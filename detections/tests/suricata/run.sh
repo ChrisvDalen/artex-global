@@ -21,14 +21,14 @@
 #
 # Usage:   detections/tests/suricata/run.sh
 # Env:     SURICATA_IMAGE (default jasonish/suricata:latest)
-#          PYTHON_IMAGE   (default python:3.12-slim)
+#          PYTHON_IMAGE   (default python:3.15-slim)
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$HERE/../../.." && pwd)"
 RULES_DIR="$REPO/detections/suricata"
 SURICATA_IMAGE="${SURICATA_IMAGE:-jasonish/suricata:latest}"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.15-slim}"
 
 NUM_FLOWS=35
 ENRICH_UA="artex-enrich/1.0"

@@ -33,15 +33,15 @@
 # notes.
 #
 # Usage:   detections/tests/sigma_match/run.sh
-# Env:     PYTHON_IMAGE    (default python:3.12-slim)
-#          PYSIGMA_VERSION (default 2.0.0 — the pinned reference version)
+# Env:     PYTHON_IMAGE    (default python:3.15-slim)
+#          PYSIGMA_VERSION (default 2.5.0 — the pinned reference version)
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$HERE/../../.." && pwd)"
 SIGMA_DIR="$REPO/detections/sigma"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
-PYSIGMA_VERSION="${PYSIGMA_VERSION:-2.0.0}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.15-slim}"
+PYSIGMA_VERSION="${PYSIGMA_VERSION:-2.5.0}"
 
 # Everything runs inside the container: check.sh installs the pinned pySigma and
 # runs check.py, which asserts the three properties and exits non-zero on any

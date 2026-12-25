@@ -25,13 +25,13 @@
 # suites (PYTHON_IMAGE, SIGMA_CLI_VERSION).
 #
 # Usage:   detections/tests/check-defense-template.sh
-# Env:     PYTHON_IMAGE      (default python:3.12-slim)
+# Env:     PYTHON_IMAGE      (default python:3.15-slim)
 #          SIGMA_CLI_VERSION (default 3.1.0 — the pinned reference version)
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$HERE/../.." && pwd)"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.15-slim}"
 SIGMA_CLI_VERSION="${SIGMA_CLI_VERSION:-3.1.0}"
 
 # Install the pinned sigma-cli plus the same four backends the sigma_backends suite
