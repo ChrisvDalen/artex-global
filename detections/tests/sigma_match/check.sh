@@ -13,7 +13,7 @@
 # POSIX sh (the slim image ships dash). Exits non-zero if any assertion fails.
 set -eu
 
-VERSION="${PYSIGMA_VERSION:-2.0.0}"
+VERSION="${PYSIGMA_VERSION:-2.5.0}"
 
 pip install --quiet --disable-pip-version-check "pysigma==${VERSION}" >/dev/null 2>&1
 

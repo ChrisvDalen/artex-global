@@ -18,7 +18,7 @@
 # The four exclusions and the rationale for each live in validators.yml.
 #
 # Usage:   detections/tests/sigma_lint/run.sh
-# Env:     PYTHON_IMAGE                (default python:3.12-slim)
+# Env:     PYTHON_IMAGE                (default python:3.15-slim)
 #          SIGMA_CLI_VERSION           (default 3.1.0 — the pinned reference version)
 #          SIGMAHQ_VALIDATORS_VERSION  (default 0.21.0 — the pinned validator plugin)
 set -euo pipefail
@@ -26,7 +26,7 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$HERE/../../.." && pwd)"
 SIGMA_DIR="$REPO/detections/sigma"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.15-slim}"
 SIGMA_CLI_VERSION="${SIGMA_CLI_VERSION:-3.1.0}"
 SIGMAHQ_VALIDATORS_VERSION="${SIGMAHQ_VALIDATORS_VERSION:-0.21.0}"
 

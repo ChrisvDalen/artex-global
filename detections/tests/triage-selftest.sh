@@ -19,12 +19,12 @@
 # the repo tree.
 #
 # Usage:   detections/tests/triage-selftest.sh
-# Env:     PYTHON_IMAGE  (default python:3.12-slim)
+# Env:     PYTHON_IMAGE  (default python:3.15-slim)
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$HERE/../.." && pwd)"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.15-slim}"
 
 docker run --rm \
   -v "$REPO/detections/triage:/triage:ro" \

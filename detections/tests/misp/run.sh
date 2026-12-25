@@ -14,14 +14,14 @@
 # Nothing is installed on the host and nothing is written to the repo tree.
 #
 # Usage:   detections/tests/misp/run.sh
-# Env:     PYTHON_IMAGE    (default python:3.12-slim)
-#          PYMISP_VERSION  (default 2.5.34.4 — the pinned reference version)
+# Env:     PYTHON_IMAGE    (default python:3.15-slim)
+#          PYMISP_VERSION  (default 3.0.0 — the pinned reference version)
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$HERE/../../.." && pwd)"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
-PYMISP_VERSION="${PYMISP_VERSION:-2.5.34.4}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.15-slim}"
+PYMISP_VERSION="${PYMISP_VERSION:-3.0.0}"
 
 docker run --rm \
   -e ARTEX_REPO_ROOT=/repo \

@@ -225,7 +225,7 @@ RESULT: PASS
 ```
 
 The script exits non-zero if any assertion fails, so it drops straight into CI or a pre-commit hook. pySigma is
-pinned to a reference version (`2.0.0`); override it with `PYSIGMA_VERSION`, or the image with `PYTHON_IMAGE`,
+pinned to a reference version (`2.5.0`); override it with `PYSIGMA_VERSION`, or the image with `PYTHON_IMAGE`,
 if you mirror them internally.
 
 ## Sigma backend portability — [`sigma_backends/`](sigma_backends/)
